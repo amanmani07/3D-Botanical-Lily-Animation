@@ -9,7 +9,7 @@ The animation progressively constructs the bouquet, revealing its stems, leaves,
 ## ✨ Project Preview
 
 <!-- Add your demo GIF here -->
-![3D Botanical Lily Animation](assets/demo.gif)
+![3D Botanical Lily Animation](demo.gif)
 
 ## 🎯 Project Overview
 
@@ -69,7 +69,7 @@ The generated bouquet consists of:
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/3D-Botanical-Lily-Animation.git
+git clone https://github.com/amanmani07/3D-Botanical-Lily-Animation.git
 cd 3D-Botanical-Lily-Animation
 ```
 
